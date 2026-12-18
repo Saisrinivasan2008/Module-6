@@ -30,6 +30,14 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 ## 💻 Program
 
+<img width="562" height="642" alt="Screenshot 2026-12-18 133615" src="https://github.com/user-attachments/assets/bfe99c40-b84a-4aa2-8fc9-04d947c59287" />
+
+
+
 ## Output
 
+<img width="268" height="65" alt="Screenshot 2026-12-18 133624" src="https://github.com/user-attachments/assets/3c892f7b-38e7-4da8-ac4f-2c66d9a74986" />
+
+
 ## Result
+Ths the code was runned sucessfully.

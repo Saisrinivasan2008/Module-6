@@ -26,6 +26,14 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ## 💻 Program
 
+
+<img width="490" height="327" alt="Screenshot 2026-12-18 134403" src="https://github.com/user-attachments/assets/9f78a647-f047-4a37-885b-52ae74cc951d" />
+
+
 ## Output
 
+<img width="105" height="62" alt="Screenshot 2026-12-18 134200" src="https://github.com/user-attachments/assets/5057aed7-8534-415c-aece-0c62070228a0" />
+
+
 ## Result
+Thus the code was runned sucessfully.

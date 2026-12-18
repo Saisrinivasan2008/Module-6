@@ -27,6 +27,17 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 
 ## 💻 Program
 
+<img width="522" height="528" alt="Screenshot 2026-12-18 134606" src="https://github.com/user-attachments/assets/43456844-e9f4-4a15-864b-99dba9ce22d7" />
+
+
+
 ## Output
 
+<img width="168" height="112" alt="Screenshot 2026-12-18 134611" src="https://github.com/user-attachments/assets/84a8d234-dd44-4e2a-b423-b3c9b1b246d1" />
+
+
+
 ## Result
+Thus the code was runned sucessfully.
+
+
